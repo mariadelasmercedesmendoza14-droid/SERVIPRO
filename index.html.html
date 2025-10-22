@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servipro - Páginas Web para Emprendimientos</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #D8BFD8; /* Violeta claro */
+            color: #000000; /* Negro para contraste */
+        }
+        header {
+            background-color: #87CEEB; /* Azul claro */
+            padding: 20px;
+            text-align: center;
+            color: #FFFFFF; /* Blanco para contraste */
+            position: relative;
+        }
+        header img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+        .section {
+            margin-bottom: 40px;
+            background-color: #FFFFFF; /* Blanco */
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid #87CEEB; /* Azul claro para borde */
+        }
+        .section img {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border-radius: 10px;
+            margin: 10px auto;
+            display: block;
+        }
+        .plan {
+            border: 2px solid #87CEEB; /* Azul claro */
+            padding: 20px;
+            margin: 10px;
+            background-color: #FFFFFF; /* Blanco */
+            color: #000000; /* Negro */
+            border-radius: 10px;
+            text-align: center;
+            flex: 1;
+        }
+        .plans-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .price {
+            font-size: 28px;
+            color: #D8BFD8; /* Violeta claro para acento */
+            font-weight: bold;
+        }
+        button {
+            background-color: #D8BFD8; /* Violeta claro */
+            color: #000000; /* Negro para contraste */
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #C8A2C8; /* Violeta ligeramente más oscuro */
+        }
+        #cart {
+            background-color: #87CEEB; /* Azul claro */
+            color: #000000; /* Negro */
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        #cart-items {
+            list-style: none;
+            padding: 0;
+        }
+        form {
+            background-color: #FFFFFF; /* Blanco */
+            color: #000000; /* Negro */
+            padding: 20px;
+            border-radius: 10px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #87CEEB; /* Azul claro */
+            border-radius: 5px;
+        }
+        .payment {
+            margin-top: 20px;
+        }
+        .payment p {
+            margin: 5px 0;
+        }
+        .services-list {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        .services-list li {
+            margin-bottom: 10px;
+        }
+        @media (max-width: 768px) {
+            .plans-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Servipro</h1>
+        <p>Páginas web personalizadas para tu emprendimiento</p>
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Computadoras y diseño web">
+    </header>
+    
+    <div class="container">
+        <!-- Historia -->
+        <div class="section">
+            <h2>Sobre Nosotros</h2>
+            <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Persona trabajando en computadora">
+            <p>Hola, soy María de las Mercedes Mendoza, fundadora de Servipro. Con años de experiencia en diseño web, ayudo a emprendedores como tú a tener presencia en línea. Desde hamburgueserías hasta ventas de vehículos, creo páginas atractivas y funcionales que impulsan tu negocio. ¡Confía en nosotros para llevar tu idea al mundo digital!</p>
+        </div>
+        
+        <!-- Planes -->
+        <div class="section">
+            <h2>Nuestros Planes</h2>
+            <div class="plans-container">
+                <div class="plan">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Hamburguesa y emprendimiento">
+                    <h3>Plan Básico</h3>
+                    <p class="price">250.000 ARS</p>
+                    <p>Página simple con diseño básico, ideal para startups.</p>
+                    <button onclick="addToCart('Plan Básico', 250000)">Agregar al Carrito</button>
+                </div>
+                <div class="plan">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Restaurante y emprendimiento">
+                    <h3>Plan Intermedio</h3>
+                    <p class="price">400.000 ARS</p>
+                    <p>Diseño avanzado con funcionalidades extras.</p>
+                    <button onclick="addToCart('Plan Intermedio', 400000)">Agregar al Carrito</button>
+                </div>
+                <div class="plan">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Vehículo y ventas">
+                    <h3>Plan Premium</h3>
+                    <p class="price">600.000 ARS</p>
+                    <p>Página completa con e-commerce y soporte personalizado.</p>
+                    <button onclick="addToCart('Plan Premium', 600000)">Agregar al Carrito</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Servicios Adicionales -->
+        <div class="section">
+            <h2>Servicios Adicionales</h2>
+            <p>Potencia tu página web con estos extras personalizados:</p>
+            <ul class="services-list">
+                <li><strong>Diseño personalizado:</strong> Adaptamos colores, logos y estilos a tu marca (ej. para una cadena de hamburgueserías).</li>
+                <li><strong>SEO básico:</strong> Optimización para aparecer en búsquedas locales (ej. "hamburguesería cerca de mí").</li>
+                <li><strong>Mantenimiento mensual:</strong> Actualizaciones y soporte técnico por 6 meses (costo extra: 50.000 ARS/mes).</li>
+                <li><strong>Integración con redes sociales:</strong> Botones para compartir menús o vehículos en Instagram/Facebook.</li>
+                <li><strong>Formularios avanzados:</strong> Para reservas en restaurantes o consultas de vehículos.</li>
+                <li><strong>Análisis de tráfico:</strong> Reportes simples con Google Analytics para ver visitas.</li>
+                <li><strong>Dominio y hosting:</strong> Ayuda para registrar un dominio (.com.ar) y alojar la página (costo extra: 20.000 ARS/año).</li>
+                <li><strong>Cursos de capacitación:</strong> Guías para que actualices tu página solo (incluido en el plan premium).</li>
+            </ul>
+        </div>
+        
+        <!-- Carrito -->
+        <div class="section" id="cart">
+            <h2>Carrito de Compras</h2>
+            <ul id="cart-items"></ul>
+            <p>Total: <span id="total">0</span> ARS</p>
+            <button onclick="clearCart()">Vaciar Carrito</button>
+        </div>
+        
+        <!-- Formulario de Datos -->
+        <div class="section">
+            <h2>Deja tus Datos</h2>
+            <form id="contact-form">
+                <label for="name">Nombre Completo:</label>
+                <input type="text" id="name" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+                
+                <label for="phone">Teléfono:</label>
+                <input type="tel" id="phone" required>
+                
+                <label for="message">Mensaje (opcional):</label>
+                <textarea id="message"></textarea>
+                
+                <button type="submit">Enviar Datos</button>
+            </form>
+        </div>
+        
+        <!-- Métodos de Pago -->
+        <div class="section payment">
+            <h2>Métodos de Pago</h2>
+            <p><strong>PayPal:</strong> Envía a mariadelasmercedesmendoza14@gmail.com</p>
+            <p><strong>Mercado Pago:</strong> Alias: mercedesmendoza99 | CBU: 0000003100030204051379</p>
+            <button onclick="proceedToPayment()">Pagar y Contactar</button>
+        </div>
+    </div>
+    
+    <script>
+        let cart = [];
+        let total = 0;
+        let orderNumber = Math.floor(Math.random() * 1000000); // Número de orden único
+        
+        function addToCart(planName, price) {
+            cart.push({ name: planName, price: price });
+            total += price;
+            updateCart();
+        }
+        
+        function updateCart() {
+            const cartItems = document.getElementById('cart-items');
+            cartItems.innerHTML = '';
+            cart.forEach(item => {
+                const li = document.createElement('li');
+                li.textContent = `${item.name} - ${item.price.toLocaleString('es-AR')} ARS`;
+                cartItems.appendChild(li);
+            });
+            document.getElementById('total').textContent = total.toLocaleString('es-AR');
+        }
+        
+        function clearCart() {
+            cart = [];
+            total = 0;
+            updateCart();
+        }
+        
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Datos enviados. Procede al pago.');
+        });
+        
+        function proceedToPayment() {
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            if (!name || !email) {
+                alert('Por favor, completa tu nombre y email antes de pagar.');
+                return;
+            }
+            const message = `Hola, quiero comprar. Número de orden: ${orderNumber}. Nombre: ${name}. Email: ${email}. Enviaré comprobante de pago.`;
+            const whatsappUrl = `https://wa.me/5491124745393?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
